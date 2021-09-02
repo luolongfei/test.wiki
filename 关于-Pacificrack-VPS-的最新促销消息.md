@@ -1,3 +1,9 @@
+<style>
+table
+{
+    margin: auto;
+}
+</style>
 ## pacificrack：2021年秋季促销，$18/年，4G内存/2核/50gSSD/5T流量，Windows/Linux
 
 |内存|CPU|SSD|流量|价格|购买|
